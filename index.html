@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>แฟ้มสะสมผลงาน | ชื่อของคุณ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>ชื่อของคุณ</strong>
+    <nav>
+      <a href="#works">ผลงาน</a>
+      <a href="#about">เกี่ยวกับ</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>ตัดต่อคลิปและทำสไลด์ ให้เรื่องเล่าเข้าใจง่าย</h1>
+      <p>สวัสดี ฉันชื่อ [ชื่อของคุณ] นี่คือผลงานที่ฉันลงมือทำเอง</p>
+      <div class="timeline" role="group" aria-label="เลือกประเภทผลงาน">
+        <button data-filter="all" aria-pressed="true">ทั้งหมด</button>
+        <button data-filter="video" aria-pressed="false">คลิปวิดีโอ</button>
+        <button data-filter="slide" aria-pressed="false">สไลด์</button>
+      </div>
+    </section>
+
+    <section id="works">
+      <h2>ผลงาน</h2>
+      <div class="works">
+        <article data-type="video">
+          <div class="thumb video">▶</div>
+          <h3>คลิปแนะนำตัว</h3>
+          <p>เขียนสั้น ๆ ว่าทำเพื่ออะไร และคุณทำส่วนไหน</p>
+          <a href="#">ดูคลิป</a>
+        </article>
+        <article data-type="slide">
+          <div class="thumb slide">▤</div>
+          <h3>สไลด์นำเสนอโครงงาน</h3>
+          <p>เขียนหัวข้อ เครื่องมือที่ใช้ และผลที่ได้</p>
+          <a href="#">เปิดสไลด์</a>
+        </article>
+        <article data-type="video">
+          <div class="thumb video">▶</div>
+          <h3>วิดีโอกิจกรรม</h3>
+          <p>เล่าว่าถ่ายอะไร และตัดต่อด้วยโปรแกรมอะไร</p>
+          <a href="#">ดูคลิป</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>เกี่ยวกับฉัน</h2>
+      <p>แนะนำตัว โรงเรียนหรือที่ทำงาน และสิ่งที่สนใจ</p>
+      <ul>
+        <li>ตัดต่อคลิปวิดีโอ</li>
+        <li>ทำสไลด์นำเสนอ</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>ติดต่อ</h2>
+      <p><a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> ชื่อของคุณ</footer>
+  <script src="script.js"></script>
+</body>
+</html>
